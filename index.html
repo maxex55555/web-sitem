@@ -3,8 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yeni Web Sitem</title>
+    <title>Programlarım — Canlı Ders Asistanı</title>
     <style>
+        * {
+            box-sizing: border-box;
+        }
         body {
             font-family: 'Segoe UI', sans-serif;
             background-color: #0f172a;
@@ -14,28 +17,99 @@
             display: flex;
             justify-content: center;
         }
-        .box {
-            max-width: 720px;
+        .container {
+            max-width: 760px;
             width: 100%;
+        }
+        .box {
             background: #1e293b;
             border: 1px solid #334155;
             border-radius: 14px;
             padding: 32px;
+            margin-bottom: 24px;
         }
         h1 {
             margin-top: 0;
+            margin-bottom: 10px;
             color: #38bdf8;
         }
         p {
             line-height: 1.6;
             color: #cbd5e1;
+            margin: 0;
+        }
+        .card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 14px;
+            padding: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+        .card-title {
+            margin: 0 0 6px 0;
+            font-size: 1.2rem;
+            color: #f8fafc;
+        }
+        .card-desc {
+            font-size: 0.95rem;
+            color: #cbd5e1;
+        }
+        .meta {
+            margin-top: 10px;
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+        .hash {
+            margin-top: 8px;
+            font-size: 0.78rem;
+            color: #94a3b8;
+            word-break: break-all;
+            font-family: Consolas, monospace;
+        }
+        .btn {
+            background: #0284c7;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 10px;
+            font-weight: 600;
+            white-space: nowrap;
+            transition: background-color 0.2s ease;
+        }
+        .btn:hover {
+            background: #0369a1;
+        }
+        @media (max-width: 600px) {
+            .card {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
         }
     </style>
 </head>
 <body>
-    <div class="box">
-        <h1>Hoş Geldin</h1>
-        <p>Bu sayfa yeni internet sitemin ilk taslağıdır. İçeriğini ve tasarımını isteğime göre şekillendireceğim.</p>
+    <div class="container">
+        <div class="box">
+            <h1>Programlarım</h1>
+            <p>Geliştirdiğim masaüstü uygulamalarını bu sayfa üzerinden ücretsiz ve doğrudan indirebilirsin.</p>
+        </div>
+
+        <div class="card">
+            <div>
+                <h2 class="card-title">Canlı Ders Asistanı</h2>
+                <p class="card-desc">Canlı dersler için hazırladığım uygulama paketi (.zip içinde .exe).</p>
+                <div class="meta">Sürüm: v1.0.0 · Dosya: CanliDersAsistani_TekDosya_v3.zip</div>
+                <div class="hash">SHA-256: 76a675d52e793d016ef5f57563917a1a7a7365c9ae9c4ff071436fd417368d51</div>
+            </div>
+            <a href="INDIRME_LINKINI_BURA_YAPISTIR" class="btn">İndir (.zip)</a>
+        </div>
     </div>
 </body>
 </html>
